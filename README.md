@@ -1,3 +1,9 @@
+> **Moved to [ViceMac](https://github.com/Dhwaj1108/ViceMac)** — this older `WinMac-16GB` repo is superseded by **ViceMac** (Native ARM64 + CrossArch, `16×` aniso, `CHARACTER_GRAPH=1`, `EFFECTS_AT_SOURCE=1`, `LIST_PRIORITY=1`, `3× MetalFX Frame Gen` default, and `./presets/16gb-m5/update.sh`).
+>
+> Get the latest version here: **https://github.com/Dhwaj1108/ViceMac**
+
+---
+
 # WinMac
 
 ![WinMac: a program window above the layers WinMac, Wine with D3DMetal, Metal and Apple Silicon](docs/images/banner.svg)
